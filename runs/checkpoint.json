@@ -1,0 +1,16 @@
+{
+  "startedAt": "2026-12-17T02:25:33.332Z",
+  "completedCycles": [
+    "once-2026-12-17T02:25"
+  ],
+  "fixedIssues": [
+    "sample/legacy.js:3:no-var"
+  ],
+  "refusedFixes": [],
+  "cycles": 1,
+  "lastSummary": {
+    "status": "succeeded",
+    "chosen": "sample/legacy.js:3:no-var",
+    "keep": true
+  }
+}

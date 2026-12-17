@@ -1,0 +1,9 @@
+{"ts":"2026-12-17T02:25:33.333Z","event":"shift.start","startedAt":"2026-12-17T02:25:33.332Z","once":true,"intervalMinutes":10,"durationHours":6.5,"pid":4391}
+{"ts":"2026-12-17T02:25:33.334Z","event":"cycle.start","cycleId":"once-2026-12-17T02:25"}
+{"ts":"2026-12-17T02:25:33.373Z","event":"scout.done","total":83,"safe":81,"sonarSource":"local-scan","dependencies":{"checked":3,"pinned":[{"name":"@future-agi/omega-core","version":"1.4.2"},{"name":"@future-agi/omega-sdk","version":"1.4.2"},{"name":"@future-agi/omega-memory","version":"1.4.2"}]},"docsDrift":["README.md missing"]}
+{"ts":"2026-12-17T02:25:33.375Z","event":"triage.done","chosen":"sample/legacy.js:3:no-var"}
+{"ts":"2026-12-17T02:25:33.385Z","event":"fixer.tirion_unavailable","issue":"sample/legacy.js:3:no-var","fallback":"deterministic-safe-fix"}
+{"ts":"2026-12-17T02:25:33.386Z","event":"fixer.done","applied":true,"file":"sample/legacy.js","line":3,"before":"var legacyValue1 = 1;","after":"const legacyValue1 = 1;","issue":"sample/legacy.js:3:no-var","via":"deterministic-safe-fix"}
+{"ts":"2026-12-17T02:25:33.796Z","event":"gatekeeper.done","keep":true,"testsPassed":true,"issuesAfter":82,"sonarGate":{"source":"local-gate","status":"UNKNOWN"}}
+{"ts":"2026-12-17T02:25:33.870Z","event":"cycle.done","cycleId":"once-2026-12-17T02:25","status":"succeeded"}
+{"ts":"2026-12-17T02:25:33.870Z","event":"shift.done","mode":"once"}
