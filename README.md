@@ -43,7 +43,7 @@ Pacing is configurable: `NIGHT_SHIFT_INTERVAL_MINUTES`,
 - Connect it to SonarQube: `/config vortex` in Tirion, sign in, pick this project.
 - SonarQube Cloud (free for public projects): import this repo; the
   quality gate must pass on `main`. CI scan lives in
-  `.github/workflows/sonar.yml` (needs the `SONAR_TOKEN` repo secret),
+  `docs/sonar-workflow.yml (move to .github/workflows/ to enable)` (needs the `SONAR_TOKEN` repo secret),
   or use SonarQube Cloud automatic analysis.
 - Set `SONAR_PROJECT_KEY` (see `.env.example`) and the Scout/Gatekeeper
   read live SonarQube Cloud issues and gate status every cycle.
