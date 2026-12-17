@@ -1,0 +1,15 @@
+{
+  "slug": "nightshift-wemakedevs",
+  "deadline_wib": "2026-12-24 01:29",
+  "paid_places": 3,
+  "cutoff": 75,
+  "estimated_score": 47,
+  "estimated_rank": null,
+  "live_score": null,
+  "restore_slot_reserved": false,
+  "verdict": "BELOW",
+  "judge_basis": "No public leaderboard; judged vs official 100pt rubric (Tirion 25, Omega 25, together 20, real-team 20, demo 10). Now: Tirion 5 (installed 0.5.0.983, headless handover coded, but no model configured and no SonarQube project yet), Omega 18 (crew workflow, checkpoint resume verified, 6.5h shift running), together 10 (Sonar API read + Tirion handover coded, not yet live), real-team 14, demo 0. Total 47 < estimated finalist cutoff 75. After Hoshi steps (WeMakeDevs register, SonarQube Cloud import+gate, free model key for Tirion, demo video) estimate ~77.",
+  "deadline_exception": false,
+  "exception_reason": "",
+  "hours_to_deadline": 160
+}
